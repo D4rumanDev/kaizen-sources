@@ -26,7 +26,7 @@ JSON comprimido con gzip:
 ```
 
 - `fuente` y `slug` identifican la ficha en la web (la URL sale de la plantilla `urls.anime` de su fuente); `anilistId` es el anime de AniList; `nivel` es cómo de segura es la decisión (`seguro`, `probable`, `mal` y `datos` por el `idMal` o los datos de la web, `mismo-id`).
-- Solo van los enlaces **automáticos y aplicados** (23.039). No van los «por revisar», los «sin resultado» ni nada decidido a mano por el usuario.
+- Solo van los enlaces **automáticos y aplicados** (26.194, el 23-dic-2026). No van los «por revisar», los «sin resultado» ni nada decidido a mano por el usuario.
 - Es una foto: el emparejado sigue mejorando y un enlace automático puede estar mal. No sustituye a la revisión.
 - `matcherVersion` es el criterio de emparejado con el que se hizo: la app solo lo usa si coincide con el suyo.
 - En una instalación limpia (sin enlaces), la app los guarda al empezar y se ahorra buscar cada ficha en AniList (`AnilistSeed`, apagado hasta que este repositorio sea público).
